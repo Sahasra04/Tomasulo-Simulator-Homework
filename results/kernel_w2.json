@@ -1,0 +1,1046 @@
+{
+  "width": 2,
+  "cycles": 63,
+  "committed": 25,
+  "mispredictions": 2,
+  "forwarded": 0,
+  "registers": {
+    "R0": 0,
+    "R1": 0,
+    "R2": 20,
+    "R3": 0,
+    "R4": 0,
+    "R5": 0,
+    "R6": 0,
+    "R7": 0,
+    "R8": 0,
+    "R9": 0,
+    "R10": 0,
+    "R11": 0,
+    "R12": 0,
+    "R13": 0,
+    "R14": 0,
+    "R15": 0,
+    "R16": 0,
+    "R17": 0,
+    "R18": 0,
+    "R19": 0,
+    "R20": 0,
+    "R21": 0,
+    "R22": 0,
+    "R23": 0,
+    "R24": 0,
+    "R25": 0,
+    "R26": 0,
+    "R27": 0,
+    "R28": 0,
+    "R29": 0,
+    "R30": 0,
+    "R31": 0,
+    "F0": 0,
+    "F1": 0,
+    "F2": 3.0,
+    "F3": 0,
+    "F4": 9.0,
+    "F5": 0,
+    "F6": 15.0,
+    "F7": 0,
+    "F8": 0,
+    "F9": 0,
+    "F10": 0,
+    "F11": 0,
+    "F12": 0,
+    "F13": 0,
+    "F14": 0,
+    "F15": 0,
+    "F16": 0,
+    "F17": 0,
+    "F18": 0,
+    "F19": 0,
+    "F20": 6.0,
+    "F21": 0,
+    "F22": 0,
+    "F23": 0,
+    "F24": 0,
+    "F25": 0,
+    "F26": 0,
+    "F27": 0,
+    "F28": 0,
+    "F29": 0,
+    "F30": 0,
+    "F31": 0
+  },
+  "memory": {
+    "4": 3.0,
+    "8": 2.0,
+    "12": 1.0,
+    "24": 15.0,
+    "28": 11.0,
+    "32": 7.0
+  },
+  "instructions": [
+    {
+      "tag": 0,
+      "pc": 0,
+      "op": "ld",
+      "args": [
+        "F2",
+        "0(R1)"
+      ],
+      "issue": 1,
+      "unit": "ls",
+      "dest": "F2",
+      "operands": [
+        [
+          null,
+          12
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "ex": [
+        2,
+        2
+      ],
+      "mem": [
+        3,
+        7
+      ],
+      "wb": 8,
+      "commit": 9,
+      "address": 12,
+      "value": 1.0,
+      "ready": true,
+      "predicted": null,
+      "end": 2,
+      "squashed": false
+    },
+    {
+      "tag": 1,
+      "pc": 1,
+      "op": "mult.d",
+      "args": [
+        "F4",
+        "F2",
+        "F20"
+      ],
+      "issue": 1,
+      "unit": "mul",
+      "dest": "F4",
+      "operands": [
+        [
+          0,
+          null
+        ],
+        [
+          null,
+          3.0
+        ]
+      ],
+      "ex": [
+        9,
+        23
+      ],
+      "mem": [],
+      "wb": 24,
+      "commit": 25,
+      "address": null,
+      "value": 3.0,
+      "ready": true,
+      "predicted": null,
+      "end": 23,
+      "squashed": false
+    },
+    {
+      "tag": 2,
+      "pc": 2,
+      "op": "ld",
+      "args": [
+        "F6",
+        "0(R2)"
+      ],
+      "issue": 2,
+      "unit": "ls",
+      "dest": "F6",
+      "operands": [
+        [
+          null,
+          32
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "ex": [
+        3,
+        3
+      ],
+      "mem": [
+        7,
+        11
+      ],
+      "wb": 12,
+      "commit": 26,
+      "address": 32,
+      "value": 4.0,
+      "ready": true,
+      "predicted": null,
+      "end": 3,
+      "squashed": false
+    },
+    {
+      "tag": 3,
+      "pc": 3,
+      "op": "add.d",
+      "args": [
+        "F6",
+        "F4",
+        "F6"
+      ],
+      "issue": 2,
+      "unit": "fp",
+      "dest": "F6",
+      "operands": [
+        [
+          1,
+          null
+        ],
+        [
+          2,
+          null
+        ]
+      ],
+      "ex": [
+        25,
+        28
+      ],
+      "mem": [],
+      "wb": 29,
+      "commit": 30,
+      "address": null,
+      "value": 7.0,
+      "ready": true,
+      "predicted": null,
+      "end": 28,
+      "squashed": false
+    },
+    {
+      "tag": 4,
+      "pc": 4,
+      "op": "sd",
+      "args": [
+        "F6",
+        "0(R2)"
+      ],
+      "issue": 3,
+      "unit": "ls",
+      "dest": null,
+      "operands": [
+        [
+          null,
+          32
+        ],
+        [
+          null,
+          0
+        ],
+        [
+          3,
+          null
+        ]
+      ],
+      "ex": [
+        4,
+        4
+      ],
+      "mem": [
+        31,
+        35
+      ],
+      "wb": null,
+      "commit": 35,
+      "address": 32,
+      "value": null,
+      "ready": true,
+      "predicted": null,
+      "end": 4,
+      "squashed": false
+    },
+    {
+      "tag": 5,
+      "pc": 5,
+      "op": "addi",
+      "args": [
+        "R1",
+        "R1",
+        "-4"
+      ],
+      "issue": 3,
+      "unit": "int",
+      "dest": "R1",
+      "operands": [
+        [
+          null,
+          12
+        ],
+        [
+          null,
+          -4
+        ]
+      ],
+      "ex": [
+        4,
+        4
+      ],
+      "mem": [],
+      "wb": 5,
+      "commit": 36,
+      "address": null,
+      "value": 8,
+      "ready": true,
+      "predicted": null,
+      "end": 4,
+      "squashed": false
+    },
+    {
+      "tag": 6,
+      "pc": 6,
+      "op": "addi",
+      "args": [
+        "R2",
+        "R2",
+        "-4"
+      ],
+      "issue": 4,
+      "unit": "int",
+      "dest": "R2",
+      "operands": [
+        [
+          null,
+          32
+        ],
+        [
+          null,
+          -4
+        ]
+      ],
+      "ex": [
+        5,
+        5
+      ],
+      "mem": [],
+      "wb": 6,
+      "commit": 37,
+      "address": null,
+      "value": 28,
+      "ready": true,
+      "predicted": null,
+      "end": 5,
+      "squashed": false
+    },
+    {
+      "tag": 7,
+      "pc": 7,
+      "op": "bne",
+      "args": [
+        "R1",
+        "R0",
+        "-8"
+      ],
+      "issue": 4,
+      "unit": "int",
+      "dest": null,
+      "operands": [
+        [
+          5,
+          null
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "ex": [
+        6,
+        6
+      ],
+      "mem": [],
+      "wb": null,
+      "commit": 38,
+      "address": null,
+      "value": null,
+      "ready": true,
+      "predicted": 8,
+      "end": 6,
+      "squashed": false
+    },
+    {
+      "tag": 8,
+      "pc": 8,
+      "op": "add.d",
+      "args": [
+        "F20",
+        "F2",
+        "F2"
+      ],
+      "issue": 5,
+      "unit": "fp",
+      "dest": "F20",
+      "operands": [
+        [
+          0,
+          null
+        ],
+        [
+          0,
+          null
+        ]
+      ],
+      "ex": [],
+      "mem": [],
+      "wb": null,
+      "commit": null,
+      "address": null,
+      "value": null,
+      "ready": false,
+      "predicted": null,
+      "end": null,
+      "squashed": true
+    },
+    {
+      "tag": 9,
+      "pc": 0,
+      "op": "ld",
+      "args": [
+        "F2",
+        "0(R1)"
+      ],
+      "issue": 8,
+      "unit": "ls",
+      "dest": "F2",
+      "operands": [
+        [
+          null,
+          8
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "ex": [
+        9,
+        9
+      ],
+      "mem": [
+        11,
+        15
+      ],
+      "wb": 16,
+      "commit": 39,
+      "address": 8,
+      "value": 2.0,
+      "ready": true,
+      "predicted": null,
+      "end": 9,
+      "squashed": false
+    },
+    {
+      "tag": 10,
+      "pc": 1,
+      "op": "mult.d",
+      "args": [
+        "F4",
+        "F2",
+        "F20"
+      ],
+      "issue": 8,
+      "unit": "mul",
+      "dest": "F4",
+      "operands": [
+        [
+          9,
+          null
+        ],
+        [
+          null,
+          3.0
+        ]
+      ],
+      "ex": [
+        17,
+        31
+      ],
+      "mem": [],
+      "wb": 32,
+      "commit": 40,
+      "address": null,
+      "value": 6.0,
+      "ready": true,
+      "predicted": null,
+      "end": 31,
+      "squashed": false
+    },
+    {
+      "tag": 11,
+      "pc": 2,
+      "op": "ld",
+      "args": [
+        "F6",
+        "0(R2)"
+      ],
+      "issue": 9,
+      "unit": "ls",
+      "dest": "F6",
+      "operands": [
+        [
+          null,
+          28
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "ex": [
+        10,
+        10
+      ],
+      "mem": [
+        15,
+        19
+      ],
+      "wb": 20,
+      "commit": 41,
+      "address": 28,
+      "value": 5.0,
+      "ready": true,
+      "predicted": null,
+      "end": 10,
+      "squashed": false
+    },
+    {
+      "tag": 12,
+      "pc": 3,
+      "op": "add.d",
+      "args": [
+        "F6",
+        "F4",
+        "F6"
+      ],
+      "issue": 9,
+      "unit": "fp",
+      "dest": "F6",
+      "operands": [
+        [
+          10,
+          null
+        ],
+        [
+          11,
+          null
+        ]
+      ],
+      "ex": [
+        33,
+        36
+      ],
+      "mem": [],
+      "wb": 37,
+      "commit": 42,
+      "address": null,
+      "value": 11.0,
+      "ready": true,
+      "predicted": null,
+      "end": 36,
+      "squashed": false
+    },
+    {
+      "tag": 13,
+      "pc": 4,
+      "op": "sd",
+      "args": [
+        "F6",
+        "0(R2)"
+      ],
+      "issue": 10,
+      "unit": "ls",
+      "dest": null,
+      "operands": [
+        [
+          null,
+          28
+        ],
+        [
+          null,
+          0
+        ],
+        [
+          12,
+          null
+        ]
+      ],
+      "ex": [
+        11,
+        11
+      ],
+      "mem": [
+        43,
+        47
+      ],
+      "wb": null,
+      "commit": 47,
+      "address": 28,
+      "value": null,
+      "ready": true,
+      "predicted": null,
+      "end": 11,
+      "squashed": false
+    },
+    {
+      "tag": 14,
+      "pc": 5,
+      "op": "addi",
+      "args": [
+        "R1",
+        "R1",
+        "-4"
+      ],
+      "issue": 10,
+      "unit": "int",
+      "dest": "R1",
+      "operands": [
+        [
+          null,
+          8
+        ],
+        [
+          null,
+          -4
+        ]
+      ],
+      "ex": [
+        11,
+        11
+      ],
+      "mem": [],
+      "wb": 13,
+      "commit": 48,
+      "address": null,
+      "value": 4,
+      "ready": true,
+      "predicted": null,
+      "end": 11,
+      "squashed": false
+    },
+    {
+      "tag": 15,
+      "pc": 6,
+      "op": "addi",
+      "args": [
+        "R2",
+        "R2",
+        "-4"
+      ],
+      "issue": 11,
+      "unit": "int",
+      "dest": "R2",
+      "operands": [
+        [
+          null,
+          28
+        ],
+        [
+          null,
+          -4
+        ]
+      ],
+      "ex": [
+        12,
+        12
+      ],
+      "mem": [],
+      "wb": 14,
+      "commit": 49,
+      "address": null,
+      "value": 24,
+      "ready": true,
+      "predicted": null,
+      "end": 12,
+      "squashed": false
+    },
+    {
+      "tag": 16,
+      "pc": 7,
+      "op": "bne",
+      "args": [
+        "R1",
+        "R0",
+        "-8"
+      ],
+      "issue": 11,
+      "unit": "int",
+      "dest": null,
+      "operands": [
+        [
+          14,
+          null
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "ex": [
+        14,
+        14
+      ],
+      "mem": [],
+      "wb": null,
+      "commit": 50,
+      "address": null,
+      "value": null,
+      "ready": true,
+      "predicted": 0,
+      "end": 14,
+      "squashed": false
+    },
+    {
+      "tag": 17,
+      "pc": 0,
+      "op": "ld",
+      "args": [
+        "F2",
+        "0(R1)"
+      ],
+      "issue": 13,
+      "unit": "ls",
+      "dest": "F2",
+      "operands": [
+        [
+          14,
+          null
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "ex": [
+        14,
+        14
+      ],
+      "mem": [
+        19,
+        23
+      ],
+      "wb": 25,
+      "commit": 51,
+      "address": 4,
+      "value": 3.0,
+      "ready": true,
+      "predicted": null,
+      "end": 14,
+      "squashed": false
+    },
+    {
+      "tag": 18,
+      "pc": 1,
+      "op": "mult.d",
+      "args": [
+        "F4",
+        "F2",
+        "F20"
+      ],
+      "issue": 13,
+      "unit": "mul",
+      "dest": "F4",
+      "operands": [
+        [
+          17,
+          null
+        ],
+        [
+          null,
+          3.0
+        ]
+      ],
+      "ex": [
+        26,
+        40
+      ],
+      "mem": [],
+      "wb": 41,
+      "commit": 52,
+      "address": null,
+      "value": 9.0,
+      "ready": true,
+      "predicted": null,
+      "end": 40,
+      "squashed": false
+    },
+    {
+      "tag": 19,
+      "pc": 2,
+      "op": "ld",
+      "args": [
+        "F6",
+        "0(R2)"
+      ],
+      "issue": 17,
+      "unit": "ls",
+      "dest": "F6",
+      "operands": [
+        [
+          null,
+          24
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "ex": [
+        18,
+        18
+      ],
+      "mem": [
+        23,
+        27
+      ],
+      "wb": 28,
+      "commit": 53,
+      "address": 24,
+      "value": 6.0,
+      "ready": true,
+      "predicted": null,
+      "end": 18,
+      "squashed": false
+    },
+    {
+      "tag": 20,
+      "pc": 3,
+      "op": "add.d",
+      "args": [
+        "F6",
+        "F4",
+        "F6"
+      ],
+      "issue": 17,
+      "unit": "fp",
+      "dest": "F6",
+      "operands": [
+        [
+          18,
+          null
+        ],
+        [
+          19,
+          null
+        ]
+      ],
+      "ex": [
+        42,
+        45
+      ],
+      "mem": [],
+      "wb": 46,
+      "commit": 54,
+      "address": null,
+      "value": 15.0,
+      "ready": true,
+      "predicted": null,
+      "end": 45,
+      "squashed": false
+    },
+    {
+      "tag": 21,
+      "pc": 4,
+      "op": "sd",
+      "args": [
+        "F6",
+        "0(R2)"
+      ],
+      "issue": 21,
+      "unit": "ls",
+      "dest": null,
+      "operands": [
+        [
+          null,
+          24
+        ],
+        [
+          null,
+          0
+        ],
+        [
+          20,
+          null
+        ]
+      ],
+      "ex": [
+        22,
+        22
+      ],
+      "mem": [
+        55,
+        59
+      ],
+      "wb": null,
+      "commit": 59,
+      "address": 24,
+      "value": null,
+      "ready": true,
+      "predicted": null,
+      "end": 22,
+      "squashed": false
+    },
+    {
+      "tag": 22,
+      "pc": 5,
+      "op": "addi",
+      "args": [
+        "R1",
+        "R1",
+        "-4"
+      ],
+      "issue": 21,
+      "unit": "int",
+      "dest": "R1",
+      "operands": [
+        [
+          null,
+          4
+        ],
+        [
+          null,
+          -4
+        ]
+      ],
+      "ex": [
+        22,
+        22
+      ],
+      "mem": [],
+      "wb": 23,
+      "commit": 60,
+      "address": null,
+      "value": 0,
+      "ready": true,
+      "predicted": null,
+      "end": 22,
+      "squashed": false
+    },
+    {
+      "tag": 23,
+      "pc": 6,
+      "op": "addi",
+      "args": [
+        "R2",
+        "R2",
+        "-4"
+      ],
+      "issue": 22,
+      "unit": "int",
+      "dest": "R2",
+      "operands": [
+        [
+          null,
+          24
+        ],
+        [
+          null,
+          -4
+        ]
+      ],
+      "ex": [
+        23,
+        23
+      ],
+      "mem": [],
+      "wb": 26,
+      "commit": 61,
+      "address": null,
+      "value": 20,
+      "ready": true,
+      "predicted": null,
+      "end": 23,
+      "squashed": false
+    },
+    {
+      "tag": 24,
+      "pc": 7,
+      "op": "bne",
+      "args": [
+        "R1",
+        "R0",
+        "-8"
+      ],
+      "issue": 22,
+      "unit": "int",
+      "dest": null,
+      "operands": [
+        [
+          22,
+          null
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "ex": [
+        24,
+        24
+      ],
+      "mem": [],
+      "wb": null,
+      "commit": 62,
+      "address": null,
+      "value": null,
+      "ready": true,
+      "predicted": 0,
+      "end": 24,
+      "squashed": false
+    },
+    {
+      "tag": 25,
+      "pc": 8,
+      "op": "add.d",
+      "args": [
+        "F20",
+        "F2",
+        "F2"
+      ],
+      "issue": 26,
+      "unit": "fp",
+      "dest": "F20",
+      "operands": [
+        [
+          null,
+          3.0
+        ],
+        [
+          null,
+          3.0
+        ]
+      ],
+      "ex": [
+        27,
+        30
+      ],
+      "mem": [],
+      "wb": 31,
+      "commit": 63,
+      "address": null,
+      "value": 6.0,
+      "ready": true,
+      "predicted": null,
+      "end": 30,
+      "squashed": false
+    }
+  ]
+}

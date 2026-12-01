@@ -1,0 +1,7 @@
+Integer adder 8 2 2
+ROB entries = 8
+Addi R1 R0 5
+Addi R1 R0 9
+Add R2 R1 R1
+Addi R0 R0 99
+Add R3 R0 R2

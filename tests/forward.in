@@ -1,0 +1,6 @@
+F1=7, F2=9, Mem[0]=1
+Mult.d F5 F1 F2
+Sd F1 0(R0)
+Sd F2 4(R0)
+Ld F3 0(R0)
+Ld F4 4(R0)

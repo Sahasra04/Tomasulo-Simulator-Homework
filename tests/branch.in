@@ -1,0 +1,5 @@
+R1=1, F1=7
+Beq R1 R1 2
+Sd F1 0(R0)
+Addi R2 R0 99
+Addi R2 R0 8
